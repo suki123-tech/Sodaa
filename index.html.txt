@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soda?</title>
+<style>
+body { margin:0; background:#f6d6de; font-family: system-ui; }
+.center { min-height:100vh; display:flex; justify-content:center; align-items:center; }
+.card { background:white; border-radius:24px; padding:20px; width:90%; max-width:600px; text-align:center; }
+button { background:#ff5a7a; color:white; border:none; border-radius:18px; padding:14px 24px; font-size:18px; margin:10px; }
+.hidden { display:none; }
+</style>
+</head>
+
+<body>
+
+<div id="ask" class="center">
+  <div class="card">
+    <img src="top.png" style="width:100%; max-height:180px; object-fit:contain;">
+    <h2>Can I pws have a Soda?</h2>
+    <button onclick="goYay()">Yes</button>
+    <button onclick="goYay()">Yes</button>
+    <p style="color:#777;">pwssssssssssss 💗</p>
+  </div>
+</div>
+
+<div id="yay" class="center hidden">
+  <div class="card">
+    <h1>YAY! 🎉</h1>
+    <img src="wink.gif" style="width:90%;">
+    <img src="yay.gif" style="width:90%;">
+    <br><br>
+    <button onclick="goBye()" style="background:#eee;color:#333;">Exit</button>
+  </div>
+</div>
+
+<div id="bye" class="center hidden">
+  <img src="bye.gif" style="width:90%;">
+</div>
+
+<script>
+function goYay() {
+  document.getElementById('ask').classList.add('hidden');
+  document.getElementById('yay').classList.remove('hidden');
+}
+function goBye() {
+  document.getElementById('yay').classList.add('hidden');
+  document.getElementById('bye').classList.remove('hidden');
+}
+</script>
+
+</body>
+</html>
